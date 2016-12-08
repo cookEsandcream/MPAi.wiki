@@ -1,0 +1,1 @@
+This page is for keeping track of any ideas we have about the tool. If we don't end up doing these, this will be handy for a "Future Work" section. Create new headings for different stuff.
