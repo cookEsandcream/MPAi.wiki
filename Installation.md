@@ -1,2 +1,21 @@
-A detailed installation guide is provided within the release zip or rar archives.
+#### A detailed installation guide is provided within the release zip or rar archives.
 
+# In summary:
+
+### Requirements:
+* Windows 7, 8.1, 10
+* Active Perl
+* SQL server 2014 express DB
+* At least 1Gb of Ram
+* Relatively modern processor
+
+### Instructions:
+
+* Download archive,
+* Extract files from archive onto the computer you wish to install on,
+* Uninstall any previous versions of MPAi (optional but recommended),
+* Read the installation guide.
+* Run setup.bat
+* After the logo has popped up and gone away the installer will start,
+* Follow instructions.
+* A shortcut will be created on your desktop, double click this to Run MPAi.
