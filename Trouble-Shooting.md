@@ -4,7 +4,7 @@
 
 ### Microphone Issues.
 
-### Installing on none English Windows.
+### Installing on non-English Windows.
 Download the .rar instead of the .zip archive.
 .zip archives do not recognize encoding during extraction, This makes them an issue on versions of windows which do not have the full language pack for English as their default language.
 
