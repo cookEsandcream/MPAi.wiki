@@ -1,4 +1,8 @@
-#### A detailed installation guide is provided within the release zip or rar archives.
+![](https://github.com/JSCooke/MPAi/blob/Release-2.1/MPAi/Resources/header.png)
+
+***
+## A detailed installation guide is provided within the release zip or rar archives.
+This should be your first port of call when attempting to install MPAi.
 
 # In summary:
 
@@ -8,6 +12,8 @@
 * SQL server 2014 express DB
 * At least 1Gb of Ram
 * Relatively modern processor
+
+***
 
 ### Instructions:
 
