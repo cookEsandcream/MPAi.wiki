@@ -1,4 +1,4 @@
-# WORK IN PROGRESS
+![](https://github.com/JSCooke/MPAi/blob/Release-2.1/WikiResources/header.png)
 # Frequently Asked Questions
 
 
