@@ -1,3 +1,5 @@
+![](https://github.com/JSCooke/MPAi/blob/Release-2.1/MPAi/Resources/header.png)
+
 **Developer's Note:** This section has been copied verbatim from a prior version of MPAi, and was written by Shawn, ([YsqEvilMax](https://github.com/YsqEvilmax)) the developer at the time. This is no longer being updated or verified, however, no changes have been made to this aspect of MPAi during our revision.
 
 **This section is only for those advanced users who are familiar with HTK and want to train their own language model.**
