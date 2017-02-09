@@ -1,3 +1,5 @@
+![](https://github.com/JSCooke/MPAi/blob/Release-2.1/MPAi/Resources/header.png)
+
 As the database proved to be one of the most problematic aspects of our development process, this page details how the database is implemented and used. Some knowledge of the way an Object Relational Model is operated is assumed - The University of Auckland's SOFTENG 325 course formed the basis of my knowledge here.
 
 The database is used to hold all of the video and audio files used by MPAi's Video and Audio players. This allows for large amounts of files to be requested, tracked and maintained relatively quickly and easily. This is particularly useful in the case of the audio files. There are currently nearly 750 files, and there are plans to add more, so a simpler system starts to become less viable. 
