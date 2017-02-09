@@ -14,10 +14,10 @@ A Recording object maintains the relationship between a SingleFile and the other
 A Speaker object holds the type of voice that is speaking in a given recording. At present, only 4 values exist in this database: "oldmale", "oldfemale", "youngmale", and "youngfemale". This links to legacy code now - these correspond to the MASCULINE_HERITAGE, FEMININE_HERITAGE, MASCULINE_MODERN, and FEMININE_MODERN enums, which cannot be persisted as easily but are used elsewhere in the program. Also of note is that the terms for these have been changed a lot during development, and may not be referred to by those names when presented to the user.
 
 ### Word
-A Word object represents the word spoken in a given recording and may have many associated recordings, as well as having its own name as a string. Each Word belongs to a Category, and is mostly used elsewhere in the program for abstraction.
+A Word object represents the word spoken in a given recording and may have many associated recordings, as well as having its own name as a string. Each Word belongs to a Category, and is mostly used elsewhere in the program for abstraction. Word is something of a misnomer, the vowel sounds such as "a" are also called words.
 
 ### Category
-A Category object can only take one of two values - "word" or "vowel", corresponding to the audio and video players, respectively, and is mostly used to sort word object. Each Category has multiple associated Words.
+A Category object can only take one of two values - "word" or "vowel", corresponding to the audio and video players, respectively, and is mostly used to sort word object. Each Category has multiple associated Words. Vowel, like word, was more accurate in a different version, and vowel now refers to any sound for which there is a video.
 
 # Adding Files to the Database
 
@@ -38,6 +38,7 @@ The user may add audio files (provided they are an administrator) by using the R
 The database has been structured to only allow a single video recording per vowel sound, and as such, the user cannot add new videos to the database. The Recording Upload form was, however, built before this was discovered, and so the functionality to do so remains there, should the database be changed to support it. The videos are uploaded in the same fashion as the audio files by the developer, that is, by placing them in AppData/Roaming/MPAi/Video, then building the database. 
 
 ### Vocal Tract Images
-The database was built and planned before the vocal tract images were, and hence, adding these videos to the database is complicated because of the limitations of the file name format. They are similar to videos, in that there can only be a single one per vowel sound, and they are uploaded by placing them in AppData/Roaming/MPAi/Video, then building the database. They differ in the way they are named and treated, however. When placed into this folder, the category field of the file name must be set to 
+The database was built and planned before the vocal tract images were, and hence, adding these videos to the database is complicated because of the limitations of the file name format. They are similar to videos, in that there can only be a single one per vowel sound, and they are uploaded by placing them in AppData/Roaming/MPAi/Video, then building the database. They differ in the way they are named and treated, however. When placed into this folder, the category field of the file name must be set to "vocaltract". When the code is reading in a file, if it sees that the category field is "vocaltract", the SingleFile is added to a Vocal Tract field of a recording, rather than the Video field, and its actual category is changed to "vowel", as all vocal tract images are of sounds, not of words. 
 
-**** FINISH THIS LATER ****
+# Deleting Files from the Database
+As with adding files, the developer can remove files by taking them out of the install, but the user is also able to delete videos by using the Recording Upload form. Of note, is that if the recording that was deleted was the last of it's Word/Speaker/Category, that Word/Speaker/Category will also be deleted.
