@@ -8,6 +8,8 @@
 The following is instructions for the constants which define the creation of the formants from a sound file.
 the methon sound.formant(..) is within the tkSnack package, and therefore in order to use the getFormants function one must have tkSnack installed. Installation Instructions can be found in the installation folder within the formant directory.
 
+The below also applies for the vowel plot (target plot)
+
 
 For the functions sound.formant(...), the following must be parameters.
 
