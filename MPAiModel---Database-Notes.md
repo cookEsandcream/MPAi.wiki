@@ -1,5 +1,3 @@
-![](https://github.com/JSCooke/MPAi/blob/Release-2.1/MPAi/Resources/header.png)
-
 As the database proved to be one of the most problematic aspects of our development process, this page details how the database is implemented and used. Some knowledge of the way an Object Relational Model is operated is assumed - The University of Auckland's SOFTENG 325 course formed the basis of my knowledge here.
 
 The database is used to hold all of the video and audio files used by MPAi's Video and Audio players. This allows for large amounts of files to be requested, tracked and maintained relatively quickly and easily. This is particularly useful in the case of the audio files. There are currently nearly 750 files, and there are plans to add more, so a simpler system starts to become less viable. 
@@ -20,3 +18,26 @@ A Word object represents the word spoken in a given recording and may have many 
 
 ### Category
 A Category object can only take one of two values - "word" or "vowel", corresponding to the audio and video players, respectively, and is mostly used to sort word object. Each Category has multiple associated Words.
+
+# Adding Files to the Database
+
+All recordings are parsed into the database using the NameParser class. The way the database and batch files are programmed, all information about a recording needs to be stored in its file name. The NameParser then takes this file name and turns it into workable objects. The filename format needs to be as follows:
+
+`[Speaker]-[Category]-[Word]-[Label].["wav" or "mp4"]`
+
+Where Speaker and Word are the speaker and word of the recording, Category is a valid category OR "voweltract" (See Vowel Tract section), Label is any string that would be valid in a file name, to make recording files unique, and the extension is either .wav or .mp4. (While the VLC Player supports other file types, MPAi does not.)
+
+When files are to be added to the database, create a new MPAiModel object (thus initialising a new database context) and call its AddOrUpdateRecordingFile method with the file name as an argument. It will use the NameParser to create new objects and add them to the database.
+
+### Audio
+Audio recordings can be added to the database by both the user and the developer. When added by the developer, they may also be used to train the HMMs used for speech analysis. The developer can add audio files by adding them to the AppData/Roaming/MPAi/Audio folder in the install files. When the database is created on the user's machine, each audio file will be parsed and added to the database. This is the only way to create audio files for new words or speakers, but be aware that **the code does not check that each object is valid when files are added this way.** Ensure that all filenames are correctly structured and spelt, otherwise files may be skipped or entered incorrectly.
+
+The user may add audio files (provided they are an administrator) by using the Recording Upload form. This does validate input, and so if a Word or Speaker is not currently in the database, the user will not be permitted to add it. When the user selects a file to add, if it does not follow the name convention, they are prompted to rename that file to the correct pattern before it is added to the database. 
+
+### Video
+The database has been structured to only allow a single video recording per vowel sound, and as such, the user cannot add new videos to the database. The Recording Upload form was, however, built before this was discovered, and so the functionality to do so remains there, should the database be changed to support it. The videos are uploaded in the same fashion as the audio files by the developer, that is, by placing them in AppData/Roaming/MPAi/Video, then building the database. 
+
+### Vocal Tract Images
+The database was built and planned before the vocal tract images were, and hence, adding these videos to the database is complicated because of the limitations of the file name format. They are similar to videos, in that there can only be a single one per vowel sound, and they are uploaded by placing them in AppData/Roaming/MPAi/Video, then building the database. They differ in the way they are named and treated, however. When placed into this folder, the category field of the file name must be set to 
+
+**** FINISH THIS LATER ****
