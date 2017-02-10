@@ -17,7 +17,8 @@ MPAi: Maori Pronunciation Aid.
 * [Trouble Shooting](https://github.com/JSCooke/MPAi/wiki/Trouble-Shooting)
 
 ## Developers
-* [Formant Plot Information](https://github.com/JSCooke/MPAi/wiki/Formant-Plot-Information)
+* [Formant Plot Info](https://github.com/JSCooke/MPAi/wiki/Formant-Plot-Information)
+* [Python Development Info](https://github.com/JSCooke/MPAi/wiki/Python-development-information)
 * [General Issues](https://github.com/JSCooke/MPAi/wiki/General-Issues-Encountered)
 * [Ideas](https://github.com/JSCooke/MPAi/wiki/Idea)
 * [Model Training](https://github.com/JSCooke/MPAi/wiki/Model-Training)
