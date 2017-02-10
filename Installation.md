@@ -16,8 +16,8 @@ This should be your first port of call when attempting to install MPAi.
 ***
 
 ### Instructions:
-
-* Download archive,
+Find the installation files in the download section in the side bar to the right ->
+* Download MPAiSetup.exe as well as the installation guide,
 * Extract files from archive onto the computer you wish to install on,
 * Uninstall any previous versions of MPAi (optional but recommended),
 * Read the installation guide.
