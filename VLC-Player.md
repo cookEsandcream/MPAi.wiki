@@ -1,4 +1,4 @@
-MPAi uses the VLC.DotNet Library to play audio and video files. This library is very useful, but it has no documentation, and it isn't widely used enough for there to be forum-style documentation and much of what is there isn't in English.
+MPAi uses the VLC.DotNet Library to play audio and video files. This library is very useful, but it has no documentation, and it isn't widely used enough for there to be forum-style documentation and much of what is there isn't in English. This page is intended as an explanation for the more complex actions we have performed with this player - anything that is more than simply taking an action on an event thrown by the VLC player.
 
 # About the VLC Player
 
@@ -16,4 +16,10 @@ The VLC player has 5 states, represented by the Vlc.DotNet.Core.Interops.Signatu
 * Ended - the current media has finished, but is still loaded into the player. Any actions can be taken.
 * Stopped - Stop has been called on the player, any media has been removed. Any Actions can be taken.
 * Playing - The player is currently playing some loaded media. 
-* Paused - Pause has been called on the media. It still has a file loaded, and keeps track of where in the file it was paused.
+* Paused - Pause has been called on the media. It still has a file loaded, and keeps track of where in the file it was paused. Calling Play again will resume playback.
+* Error - Something has gone wrong with the player and it cannot recover.
+
+# Playing Media
+
+To play a media file, you have to pass in two arguments: a file path of the media to play, and several other parameters as a string array. The VLC player has no documentation on what these parameters are, so MPAi doesn't use them, and the file path is set by pulling recording information from the database. 
+Next, we also found that in order to prevent issues with the repeat functionality, the VLC player's Play method needs to be invoked asynchronously, otherwise it would end up in an error state. In our code, this is always done through the asyncPlay method, using a delegate to invoke the player. Stop works similarly in that it needs to be called asynchronously, and is called by asyncStop.
