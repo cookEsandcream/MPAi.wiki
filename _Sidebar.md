@@ -1,6 +1,6 @@
 # MPAi
 ![](https://github.com/JSCooke/MPAi/blob/Release-2.1/WikiResources/SplashScreen.png)  
-##### MPAi: Maori Pronunciation Aid.  
+MPAi: Maori Pronunciation Aid.  
 ##### Latest stable release:  
 [4.1 (07/02/2016)](https://github.com/JSCooke/MPAi/releases/tag/v4.1)  
 ##### Latest development release:  
