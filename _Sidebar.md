@@ -1,4 +1,5 @@
 # MPAi
+![](https://github.com/JSCooke/MPAi/blob/Release-2.1/WikiResources/SplashScreen.png)
 ## Home
 * [Home](https://github.com/JSCooke/MPAi/wiki)
 
