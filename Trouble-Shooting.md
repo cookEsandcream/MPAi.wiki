@@ -7,6 +7,8 @@ It has been observed in some situations that MPAi must be run as administrator. 
 The majority of the features of MPAi requires the use of a microphone. Please make sure to have a microphone plugged in to the computer while running the program. 
 
 ### Installing on non-English Windows.
+MPAi was developed for use in English, particularly within an English version of Microsoft Windows. Therefore we cannot be sure of its stability or functionality within a non English version of Microsoft Windows, even if English is installed but not set to the default language.
+ 
 Download the .rar instead of the .zip archive.
 .zip archives do not recognize encoding during extraction, This makes them an issue on versions of windows which do not have the full language pack for English as their default language.
 
