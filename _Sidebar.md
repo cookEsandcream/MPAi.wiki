@@ -10,12 +10,12 @@
 * [Trouble Shooting](https://github.com/JSCooke/MPAi/wiki/Trouble-Shooting)
 
 ## Developers
-* [Formant Plot Information](https://github.com/JSCooke/MPAi/wiki/Developer:-Formant-Plot-Information)
-* [General Issues](https://github.com/JSCooke/MPAi/wiki/Developer:-General-Issues-Encountered)
-* [Ideas](https://github.com/JSCooke/MPAi/wiki/Developer:-Idea)
-* [Model Training](https://github.com/JSCooke/MPAi/wiki/Developer:-Model-Training)
-* [Database Notes](https://github.com/JSCooke/MPAi/wiki/Developer:-MPAiModel-Database-Notes)
-* [Code Structure](https://github.com/JSCooke/MPAi/wiki/Developer:-Notes-on-MPAi-Code-Structure)
+* [Formant Plot Information](https://github.com/JSCooke/MPAi/wiki/Formant-Plot-Information)
+* [General Issues](https://github.com/JSCooke/MPAi/wiki/General-Issues-Encountered)
+* [Ideas](https://github.com/JSCooke/MPAi/wiki/Idea)
+* [Model Training](https://github.com/JSCooke/MPAi/wiki/Model-Training)
+* [Database Notes](https://github.com/JSCooke/MPAi/wiki/MPAiModel-Database-Notes)
+* [Code Structure](https://github.com/JSCooke/MPAi/wiki/Notes-on-MPAi-Code-Structure)
 
 ## Download
 * [MPAi 4.2 Pre-Release](https://github.com/JSCooke/MPAi/releases/tag/v4.2-Pre1)
