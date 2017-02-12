@@ -1,4 +1,4 @@
-![](https://github.com/JSCooke/MPAi/blob/Release-2.1/MPAi/Resources/header.png)
+![](https://github.com/JSCooke/MPAi/blob/master/WikiResources/header.png)
 
 # Preface
 The MPAi project has been going on for 8 years. Many developers, languages and iterations have been involved in getting it to its current state. As such, there are various components that have been implemented in different languages, and to an outsider going in, the architecture can seem a little confusing. This document is a general guide to the structure of the application, to aid future developers in understanding the application, so that they can change it with more information at their disposal.
