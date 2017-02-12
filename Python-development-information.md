@@ -1,3 +1,5 @@
+![](https://github.com/JSCooke/MPAi/blob/master/WikiResources/header.png)
+
 ##Python Development of MPAi.
 
 In order to edit the python code you will need the following packages:  
