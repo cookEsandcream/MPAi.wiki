@@ -1,3 +1,4 @@
+![](https://github.com/JSCooke/MPAi/blob/master/WikiResources/header.png)
 # Preface
 This article is a general assortment of issues that the developers of MPAi have encountered that made pose an problem for future developers, or which could still be improved upon.
 
