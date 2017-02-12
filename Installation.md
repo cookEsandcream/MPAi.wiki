@@ -1,4 +1,4 @@
-![](https://github.com/JSCooke/MPAi/blob/Release-2.1/MPAi/Resources/header.png)
+![](https://github.com/JSCooke/MPAi/blob/master/WikiResources/header.png)
 
 ***
 ## A detailed installation guide is provided within the release zip or rar archives.
