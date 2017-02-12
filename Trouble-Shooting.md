@@ -1,4 +1,4 @@
-![](https://github.com/JSCooke/MPAi/blob/Release-2.1/WikiResources/header.png)
+![](https://github.com/JSCooke/MPAi/blob/master/WikiResources/header.png)
 
 ### Admin Issues.
 It has been observed in some situations that MPAi must be run as administrator. If you are getting an error in regards to access restrictions try running MPAi as administrator.
