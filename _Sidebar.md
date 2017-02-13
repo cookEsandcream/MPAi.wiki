@@ -25,6 +25,7 @@ MPAi: Maori Pronunciation Aid.
 * [Database Notes](https://github.com/JSCooke/MPAi/wiki/MPAiModel-Database-Notes)
 * [Code Structure](https://github.com/JSCooke/MPAi/wiki/Notes-on-MPAi-Code-Structure)
 * [Installer Construction](https://github.com/JSCooke/MPAi/wiki/NSIS-Installer-Information)  
+
 ## Summer Release  
 * [Major Updates for Summer Release](https://github.com/JSCooke/MPAi/wiki/Major-Updates-for-Summer-Release)
 
