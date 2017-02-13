@@ -1,4 +1,4 @@
  - [ ] MPAi Splitting (split Words and Vowels)
- - [ ] Video Player (add feminine videos, fix invalid state)
- - [ ] Administrator Console Overhaul
+ - [x] Video Player (add feminine videos, fix invalid state)
+ - [x] Administrator Console Overhaul
  - [ ] Renaming (MPAiSpeak, MPAiSound, Namespaces)
