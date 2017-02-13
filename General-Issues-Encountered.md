@@ -14,4 +14,5 @@ This pipe was the best method we could come up with to communicate information f
 # Security issues
 The focus of our development has not been on security. Thus, there are issues that remain in relation to security that future developers may wish to know about. The above mentioned pipe is an example of this. Another is the fact that the password property of MPAiUser is publicly accessible, which is clearly unsafe with passwords. The file that stores usernames and password is not encrypted, and also is located at the location of installation. The user does not have to enter their password before changing it.
 
- 
+# Speech Recognition
+In the speech recognition test, the recognition algorithm is not gendered/aged. As a result, due to the various pronunciations of words depending on these factors, speech recognition is not fully reliable for similar words. For example, the old female recordings of 'Hau' get recognised as 'Pau'.
