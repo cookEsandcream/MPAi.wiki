@@ -26,10 +26,32 @@ The "More..." button will display several other options, listed below:
 * Return all settings to their defaults.
 
 ## Test - Speech Analysis
-## Speak Scoreboard
+![](https://github.com/JSCooke/MPAi/blob/Release-2.1/WikiResources/SpeechRecognitionTestExtended.PNG)
+
+The Speech Recognition test is MPAi's tool for improving your pronunciation of commonly misspoken Maori words. Select a word from the drop down list, and record yourself saying it. You may play this sound back, try again, or you can analyse your pronunciation, in comparison to the words on the MPAi database.
+
+The "More..." button will display more advanced features. The first of these allows you to select which recording device you're speaking into.The second, a list of your past recordings, allows you to:
+* Review old recordings, by selecting them to play again.
+* Add your own recordings from elsewhere on your PC as .wav files.
+* Delete an old recording.
+* Rename an existing recording. 
+
+You may also review your best scores for each word using the scoreboard.
+
 # Sound Application
 
 ## Learn - Video Player
+![](https://github.com/JSCooke/MPAi/blob/Release-2.1/WikiResources/VideoPlayerExtended.PNG)
+
+The Video Player is MPAi's means of teaching you how to pronounce particular Maori vowel and consonant sounds. There are two tools available with which to refine your vowel sounds. The first are video recordings of our experts pronouncing words correctly, so you can watch their mouth shapes. The second are animated abstractions of the tongue and throat, created from MRI images of Maori speakers, so you can ensure your mouth is moving correctly. The drop down list of words allows you to select from the words with vocal tract animations and the words with videos, highlighted in brackets by the words. 
+
+The "More..." button will display several other options, listed below:
+* Repeat the same sound a set number of times, or infinitely, by sliding the slider to the right.
+* Add your voice to be played straight after the recorded video, or upload it from a file.
+* Play the next sound in the database after the current one finishes.
+* Adjust the list of sounds that you are working with.
+* Return all settings to their defaults.
+
 ## Test - Vowel Target
 ## Test - Formant Plot
 ## Sound ScoreBoard
