@@ -16,3 +16,6 @@ The focus of our development has not been on security. Thus, there are issues th
 
 # Speech Recognition
 In the speech recognition test, the recognition algorithm is not gendered/aged. As a result, due to the various pronunciations of words depending on these factors, speech recognition is not fully reliable for similar words. For example, the old female recordings of 'Hau' get recognised as 'Pau'.
+
+# VLC Library
+This library is not at all well documented, and has some issues. The only way we could get it to loop properly was to introduce an asyncronous play/stop method.
