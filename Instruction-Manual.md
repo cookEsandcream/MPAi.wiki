@@ -54,8 +54,17 @@ The "More..." button will display several other options, listed below:
 
 ## Test - Vowel Target
 ## Test - Formant Plot
-## Sound ScoreBoard
 
 # Admin Controls
 Using the admin account you have access to several special controls that the normal user doesn't.
 Allowing customization of the application for all users on the computer.
+
+## System Paths
+![](https://github.com/JSCooke/MPAi/blob/Release-2.1/WikiResources/FilePaths.PNG)
+
+This screen allows you to set where MPAi will look for key folders. It is not recommended that you change these, as there are several key files that MPAi expects to find in these folders. However, if you would like to move MPAi, changing these paths will prevent errors.
+
+## Recording Upload
+![](https://github.com/JSCooke/MPAi/blob/Release-2.1/WikiResources/UploadScreen.PNG)
+
+MPAi also allows the administrator to add their own audio files to the list of words played in the Audio Player. This also means that it will be used to analyse speech in the Speech Recognition Test. Similarly, you can also remove recordings from the database, if you would prefer them not be used. Be aware that these changes are permanent, and will require that you repair your install if you remove the MPAi default files and want them back.
