@@ -68,3 +68,10 @@ This screen allows you to set where MPAi will look for key folders. It is not re
 ![](https://github.com/JSCooke/MPAi/blob/Release-2.1/WikiResources/UploadScreen.PNG)
 
 MPAi also allows the administrator to add their own audio files to the list of words played in the Audio Player. This also means that it will be used to analyse speech in the Speech Recognition Test. Similarly, you can also remove recordings from the database, if you would prefer them not be used. Be aware that these changes are permanent, and will require that you repair your install if you remove the MPAi default files and want them back.
+
+## Administrator Console
+![](https://github.com/JSCooke/MPAi/blob/Release-2.1/WikiResources/AdminConsole.PNG)
+
+The Administrator Console is where an admin user can administrate other users. It can be used to reset another user's password, in case they forget their password and need a new one. This is achieved by clicking the 'reset' button next to the appropriate user, which will bring up a dialog which has a randomly generated password in the text box. The administrator can confirm that password, or replace it with a password of their choice. The admin can also delete a user, by clicking the 'delete' button, or set whether they are an admin, by checking the 'is admin' checkbox.
+
+Note: the original admin (i.e. the user with username 'admin') will never appear in the administrator console; this is so that there is always at least one admin account in MPAi).
