@@ -19,3 +19,6 @@ In the speech recognition test, the recognition algorithm is not gendered/aged. 
 
 # VLC Library
 This library is not at all well documented, and has some issues. The only way we could get it to loop properly was to introduce an asyncronous play/stop method.
+
+# WinForms Designer
+The unfortunate thing about winforms designer is that it does not handle polymorphic GUI components very well. Thus, in some places, the designer will not work, and Visual Studios will notify the user that the form could not be loaded, and that an error occurred. Any form using the menustrip will have this issue; to be able to modify those forms, comment out every line in the menustrip constructor except initialiseComponent(). After you have finished modifying forms that use the menustrip, or are about to commit to git, uncomment these lines. 
