@@ -26,9 +26,7 @@ MPAi: Maori Pronunciation Aid.
 * [Code Structure](https://github.com/JSCooke/MPAi/wiki/Notes-on-MPAi-Code-Structure)
 * [Installer Construction](https://github.com/JSCooke/MPAi/wiki/NSIS-Installer-Information)
 * [Suggestions for Future Development](https://github.com/JSCooke/MPAi/wiki/Suggestions-For-Future-Development)
-
-## Summer Release  
-* [Major Updates for Summer Release](https://github.com/JSCooke/MPAi/wiki/Major-Updates-for-Summer-Release)
+* [Vocal Tract Animation Creation Kit](https://github.com/JSCooke/MPAi/wiki/Vocal-Tract-Animation-Creation-Kit)
 
 ## Download
 * [MPAi 4.2 Pre-Release](https://github.com/JSCooke/MPAi/releases/tag/v4.2-Pre1)
