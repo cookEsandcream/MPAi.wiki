@@ -1,4 +1,3 @@
-# WORK IN PROGRESS...
 ![](https://github.com/JSCooke/MPAi/blob/master/WikiResources/header.png)
 
 **Note that the images were taken on a development build of MPAi. Some images may not necessarily match the final product.**
