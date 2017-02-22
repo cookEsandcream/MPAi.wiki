@@ -17,19 +17,19 @@ MPAi: Maori Pronunciation Aid.
 * [Trouble Shooting](https://github.com/JSCooke/MPAi/wiki/Trouble-Shooting)
 
 ## Developers
+* [Code Structure](https://github.com/JSCooke/MPAi/wiki/Notes-on-MPAi-Code-Structure)
+* [Database Notes](https://github.com/JSCooke/MPAi/wiki/MPAiModel-Database-Notes)
 * [Formant Plot Info](https://github.com/JSCooke/MPAi/wiki/Formant-Plot-Information)
-* [Python Development Info](https://github.com/JSCooke/MPAi/wiki/Python-development-information)
 * [General Issues](https://github.com/JSCooke/MPAi/wiki/General-Issues-Encountered)
 * [Ideas](https://github.com/JSCooke/MPAi/wiki/Idea)
-* [Model Training](https://github.com/JSCooke/MPAi/wiki/Model-Training)
-* [Database Notes](https://github.com/JSCooke/MPAi/wiki/MPAiModel-Database-Notes)
-* [VLC Player](https://github.com/JSCooke/MPAi/wiki/VLC-Player)
-* [Code Structure](https://github.com/JSCooke/MPAi/wiki/Notes-on-MPAi-Code-Structure)
 * [Installer Construction](https://github.com/JSCooke/MPAi/wiki/NSIS-Installer-Information)
+* [Model Training](https://github.com/JSCooke/MPAi/wiki/Model-Training)
+* [Python Development Info](https://github.com/JSCooke/MPAi/wiki/Python-development-information)
+* [Scoreboard System](https://github.com/JSCooke/MPAi/wiki/Scoreboard-System)
 * [Suggestions for Future Development](https://github.com/JSCooke/MPAi/wiki/Suggestions-For-Future-Development)
 * [Vocal Tract Animation Creation Kit](https://github.com/JSCooke/MPAi/wiki/Vocal-Tract-Animation-Creation-Kit)
 * [Vocal Tract Resources](https://github.com/JSCooke/MPAi/wiki/Vocal-Tract-Resources)
-* [Scoreboard System](https://github.com/JSCooke/MPAi/wiki/Scoreboard-System)
+* [VLC Player](https://github.com/JSCooke/MPAi/wiki/VLC-Player)
 
 ## Download
 * [MPAi 4.2 Pre-Release](https://github.com/JSCooke/MPAi/releases/tag/v4.2-Pre1)
