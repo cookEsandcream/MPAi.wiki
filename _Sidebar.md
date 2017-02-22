@@ -23,6 +23,7 @@ MPAi: Maori Pronunciation Aid.
 * [Ideas](https://github.com/JSCooke/MPAi/wiki/Idea)
 * [Model Training](https://github.com/JSCooke/MPAi/wiki/Model-Training)
 * [Database Notes](https://github.com/JSCooke/MPAi/wiki/MPAiModel-Database-Notes)
+* [VLC Player](https://github.com/JSCooke/MPAi/wiki/VLC-Player)
 * [Code Structure](https://github.com/JSCooke/MPAi/wiki/Notes-on-MPAi-Code-Structure)
 * [Installer Construction](https://github.com/JSCooke/MPAi/wiki/NSIS-Installer-Information)
 * [Suggestions for Future Development](https://github.com/JSCooke/MPAi/wiki/Suggestions-For-Future-Development)
