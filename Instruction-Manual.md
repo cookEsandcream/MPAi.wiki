@@ -13,7 +13,7 @@ Note: Users are only accessible from a single computer, If you wish to use MPAi 
 # MPAi Words Application
 
 ## Learn - Audio Player
-![](https://github.com/JSCooke/MPAi/blob/Release-2.1/WikiResources/AudioPlayerExtended.PNG)
+![](https://github.com/JSCooke/MPAi/blob/Release-2.1/WikiResources/AudioPlayerExpanded.PNG)
 
 The Audio Player is MPAi's means of teaching you how to pronounce key Maori words. MPAi has access to a database of words recorded from a wide variety of ages, speakers, and locations. From the drop down box, you may select from these. Pressing forward or back will cycle through the different types of voices, and pressing play will play them for you. 
 
