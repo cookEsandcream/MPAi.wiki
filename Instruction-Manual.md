@@ -25,7 +25,7 @@ The "More..." button will display several other options, listed below:
 * Return all settings to their defaults.
 
 ## Test - Speech Analysis
-![](https://github.com/JSCooke/MPAi/blob/Release-2.1/WikiResources/SpeechRecognitionTestExtended.PNG)
+![](https://github.com/JSCooke/MPAi/blob/spliting-MPAi/WikiResources/SpeechRecognitionTestExpanded.PNG)
 
 The Speech Recognition test is MPAi's tool for improving your pronunciation of commonly misspoken Maori words. Select a word from the drop down list, and record yourself saying it. You may play this sound back, try again, or you can analyse your pronunciation, in comparison to the words on the MPAi database.
 
