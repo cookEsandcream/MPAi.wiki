@@ -52,7 +52,7 @@ The "More..." button will display several other options, listed below:
 * Return all settings to their defaults.
 
 ## Test - Vowel Target
-
+![](https://github.com/JSCooke/MPAi/blob/spliting-MPAi/WikiResources/TargetFinished.PNG)
 The vowel plot allows you to practice and test your ability to pronounce long Maori vowel sounds.
 Click on the target to begin your recording and similarly click on the target to finish or wait till it finishes on its own.
 A score is generated based on your plots position relative to the mean value for correctly pronouncing a vowel.
@@ -61,7 +61,9 @@ This score is saved and can be viewed on a scoreboard at a later time.
 There is an optional axis which can be used to aid you to pronouncing the vowels more correctly, this can be activated by clicking on the toggle axis button in the bottom right hand side of the application. Hovering over the button will just show the axis while the mouse is over the button. Clicking will show the axis until the button is clicked again.
 
 ## Test - Formant Plot
+![](https://github.com/JSCooke/MPAi/blob/spliting-MPAi/WikiResources/Formant1.png)
 The formant plot is a tool which allows you to practice and test your ability to pronounce Maori sounds, you can work on particular vowel or on diphones between vowels. To start recording either click on the plot or on the recording button at the bottom of the application. Similarly to stop recording click on the Stop button or on the plot. At this point you have the option to save your recording, and load it back in. This provides some additional information such as highlighting the flow of plots by connect them with a line. This option can be unselected in the options menu.
+![](https://github.com/JSCooke/MPAi/blob/spliting-MPAi/WikiResources/FormantLinks.png)
 # Admin Controls
 Using the admin account you have access to several special controls that the normal user doesn't.
 Allowing customization of the application for all users on the computer.
