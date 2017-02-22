@@ -1,4 +1,4 @@
-# Scoreboard model code
+# Scoreboard Model Code
 The general layout of the scoreboard classes for MPAi Words and MPAi Sounds is quite similar. There are the scoreboard items themselves, which contain the scores for the individual words/sounds, and also advice on how to better pronounce them, in the case of the words. The scoreboard items are held inside a scoreboard session. A scoreboard session is created for each session of the MPAi speech recognition test or vowel plot, and has a date and time of creation. The sessions are then contained within a scoreboard. The scoreboard contains all the sessions for a single user over all the existence of MPAi.
 
 # Scoreboard Persistence 
