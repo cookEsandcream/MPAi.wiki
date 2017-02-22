@@ -10,7 +10,7 @@ Once your username and password have been entered you can choose between MPAi sp
 Note: Users are only accessible from a single computer, If you wish to use MPAi on multiple computers you will have to make multiple accounts, one per computer.
 
 
-# Speak Application
+# MPAi Words Application
 
 ## Learn - Audio Player
 ![](https://github.com/JSCooke/MPAi/blob/Release-2.1/WikiResources/AudioPlayerExtended.PNG)
@@ -37,7 +37,7 @@ The "More..." button will display more advanced features. The first of these all
 
 You may also review your best scores for each word using the scoreboard.
 
-# Sound Application
+# MPAi Sounds Application
 
 ## Learn - Video Player
 ![](https://github.com/JSCooke/MPAi/blob/Release-2.1/WikiResources/VideoPlayerExtended.PNG)
